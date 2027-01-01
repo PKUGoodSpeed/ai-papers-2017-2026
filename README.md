@@ -1,9 +1,9 @@
 # AI Milestone Papers (2017–2026)
 
-A 60-day intensive, methodology-first learning system covering **76 milestone AI papers** from *Attention Is All You Need* (2017) through 2026 frontier agentic and reasoning systems.
+An ongoing, methodology-first learning system covering **76 milestone AI papers** from *Attention Is All You Need* (2017) through 2026 frontier agentic and reasoning systems.
 
 - **Goal:** Master core methodologies, architectural trade-offs, and failure modes—without getting bogged down in minor ablation tables.
-- **Format:** English Markdown distillation cards + Notebook Quiz/Flashcards + Anime-style YouTube Deep-Dives & 3-min Shorts.
+- **Format:** English Markdown distillation cards + Gemini Notebook Quiz/Flashcards + Mili & Miller JoJo-style YouTube Deep-Dives & 3-min Shorts.
 - **Tracking Sheet:** [AI Paper Reading (Google Sheets)](https://docs.google.com/spreadsheets/d/1h7L05GGmKoiIJr8qUVLjLcGvtqt6e1JmBP6DW1FdSz8/edit)
 - **YouTube Channel:** `<PENDING_CHANNEL_URL>`
 
@@ -13,7 +13,7 @@ A 60-day intensive, methodology-first learning system covering **76 milestone AI
 
 | Phase | Days | Papers | Focus |
 | :--- | :--- | :---: | :--- |
-| **Setup** | Day 1–3 | 0 | GitHub Repo, YouTube Channel & Anime Persona, Notebook/Gemini Prompt |
+| **Setup** | Day 1–3 | 0 | GitHub Repo, YouTube Channel & Mili/Miller Persona, Gemini Notebook Prompt |
 | **Wave 1** | Day 4–11 | 8 | 2017–2019 Foundations & Pre-training (Transformer, BERT, GPT-1/2, T5) |
 | **Wave 2** | Day 12–19 | 11 | 2020–2021 Scaling Laws, RAG, Multimodal & PEFT |
 | **Wave 3** | Day 20–27 | 11 | 2022–2023 Alignment, RLHF, CoT & Efficient Attention |
@@ -34,7 +34,7 @@ ai-papers-2017-2026/
 ├── manifest/
 │   └── papers_76.csv                  # Master catalog (ID, Date, Wave, Title, URL, Status)
 ├── prompt/
-│   └── paper_distill_prompt.md        # Fixed prompt for Gemini / Notebook
+│   └── paper_distill_prompt.md        # Fixed prompt for Gemini Notebook
 ├── waves/
 │   ├── W1_2017_2019_foundations/      # Markdown cards: P001_slug.md ...
 │   ├── W2_2020_2021_scaling_peft/
@@ -51,6 +51,6 @@ ai-papers-2017-2026/
 ## Daily 75-Minute Loop
 
 1. **15 min:** Audio warm-up or review previous day's quiz mistakes.
-2. **30 min:** Ingest paper into Notebook, run `prompt/paper_distill_prompt.md`, save `.md` card to `waves/`.
-3. **15 min:** Complete 15–20 key-knowledge questions via Notebook Quiz / Flashcards.
+2. **30 min:** Ingest paper into Gemini Notebook, run `prompt/paper_distill_prompt.md`, save `.md` card to `waves/`.
+3. **15 min:** Complete 15–20 key-knowledge questions via Gemini Notebook Quiz / Flashcards.
 4. **15 min:** Export 3-min anime Short script / deep-dive outline, update links, and `git push`.

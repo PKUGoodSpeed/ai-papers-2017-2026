@@ -53,11 +53,3 @@
 
 ---
 
-## 5. Deprecated Cast (Archive Only — Do Not Use in New Episodes)
-*The following v1 human characters are officially deprecated as of v2:*
-- ~~Kiro~~ (`kiro_base.png`)
-- ~~Sora~~ (`sora_base.png`)
-- ~~Eira~~ (`eira_base.png`)
-- ~~Ludo~~ (`ludo_base.png`)
-- ~~Mira~~ (`mira_base.png`)
-- ~~`cast_lineup_v1.png`~~ (superseded by `cast_lineup_v2.png`)
