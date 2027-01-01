@@ -1,103 +1,63 @@
-# Channel Bible — PaperAnime AI (JoJo-Inspired 5-Cast Edition)
+# Mili's Paper Citadel — Channel Bible (v2 · Mili & Miller Edition)
 
-## 1. Channel Positioning
-- **Suggested Name:** `PaperAnime AI` (Handle: `@paperanimeai`)
-- **Format:** English, mechanism-first AI paper breakdowns (2017–2026) featuring 5 original JoJo-inspired anime characters.
-- **Bio:**
-  > Distilling 76 milestone AI papers (2017–2026) into mechanism-first breakdowns, architectural trade-offs, and 3-minute anime algorithm shorts. No hype, no minor ablations—just why the architecture works.
-  >
-  > Full notes, quizzes & reading plan on GitHub: https://github.com/PKUGoodSpeed/ai-papers-2017-2026
-- **Tracking Sheet:** https://docs.google.com/spreadsheets/d/1h7L05GGmKoiIJr8qUVLjLcGvtqt6e1JmBP6DW1FdSz8/edit
-- **GitHub Repo:** https://github.com/PKUGoodSpeed/ai-papers-2017-2026
-- **Channel URL:** `<PENDING_CHANNEL_URL>`
-
----
-
-## 2. YouTube Playlists
-- `W1 (2017–2019): Foundations & Pre-training`
-- `W2 (2020–2021): Scaling, RAG & PEFT`
-- `W3 (2022–2023): Alignment, RLHF & CoT`
-- `W4 (2023–2024): Efficiency, MoE & Long Context`
-- `W5 (2023–2025): Agentic Systems & Multi-Agent`
-- `W6 (2024–2026): Test-Time Compute, RLVR & Frontier`
-- `3-Min Algorithm Shorts`
+## 1. Channel Identity
+- **Channel Name:** Mili's Paper Citadel
+- **Handle:** `@MilisPaperCitadel`
+- **Repository:** `https://github.com/PKUGoodSpeed/ai-papers-2017-2026`
+- **Tagline:** Landmark AI papers (2017–2026 and beyond), distilled without the fluff.
+- **Format:**
+  - **Longform:** Deep dives into architecture, core equations, ablations, and engineering trade-offs.
+  - **Shorts:** Fast-paced vertical breakdowns (key intuition / single mechanism per clip).
+- **Cadence:** Ongoing series (no fixed time cap; starting from foundational papers like `P001: Attention Is All You Need` through Agentic RL and beyond).
 
 ---
 
-## 3. Naming Conventions
+## 2. Active Cast (Dual Canine Guardians)
 
-### Long Deep-Dive (30-min Hybrid Video)
-- **Title:** `[P###] <Paper Title> (<Year>) — Methodology & Trade-offs`
-- **Description Template:**
-  - Line 1: 1-sentence core takeaway.
-  - Line 2: `GitHub Card & 18-Q Quiz: <link to waves/.../P###_slug.md>`
-  - Line 3: `Paper: <arXiv URL>`
-  - Chapters: `00:00 Hook` / `01:30 Background` / `...`
+> **Visual Style:** JoJo-inspired bold ink manga aesthetic — dramatic hatching, halftone comic dots, vibrant purple/pink/gold aura energy, and floating `ゴゴゴゴ` sound effects.
 
-### Short Animation (3-min Algorithm Focus)
-- **Title:** `[Short | P###] <Core Trick> in 3 Min`
-- **Pacing:**
-  - `0:00–0:15` Skeptic throws the bottleneck / counter-intuitive hook.
-  - `0:15–2:30` Host breaks down core dataflow, math intuition, and algorithm animation.
-  - `2:30–3:00` Skeptic asks 1 failure mode + CTA to the full wave deep-dive & GitHub card.
+### Mili — *The Lead Architect / 主讲（冷静拆解担当）*
+- **Visual Reference:** `channel/assets/mili.jpeg`
+- **Appearance:** Cream-white Shiba-like dog wearing a red plaid studded harness/vest with a braided leash.
+- **Aura / Palette:** Sunset gold, soft purple, cyan-pink energy glow.
+- **Role in Episodes:**
+  - Drives the main narrative: *What problem did the paper solve? What is the core mechanism?*
+  - Walks through diagrams, matrix dimensions, and key equations cleanly.
+  - Keeps explanations grounded, structured, and free of hand-waving.
+- **Signature Vibe:** Calm, sharp, authoritative sentinel of the Citadel.
 
----
-
-## 4. Final 5-Character Cast (Original, JoJo-Inspired)
-
-| ID | Name | Role | Vibe / Inspiration | Key Visual Anchors | Voice / TTS Direction |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| 1 | **Kiro** | Host A (Loose Genius) | Gojo × Killua | Tousled silver-blue spiky hair, dark navy high-collar techwear coat, translucent blue visor pushed up, subtle cyan finger sparks | Relaxed, sharp, witty; clear upbeat male English voice |
-| 2 | **Sora** | Host B (Calm Strategist) | Itachi | Tied-back jet-black hair, dark charcoal high-collar coat with crimson inner trim, calm piercing gaze | Composed, analytical, measured; smooth deep male English voice |
-| 4 | **Eira** | Host C (Knowledge Seeker) | Echidna | Long flowing silver-white hair, minimalist jet-black high-collar coat, steaming glowing cyan teacup | Elegant, inquisitive, intense; magnetic calm female English voice |
-| 7 | **Ludo** | Skeptic A (Oddball Theorist) | L | Messy black hair, pronounced dark circles, loose crisp white shirt, crouched holding a glowing geometric cube | Flat, hyper-rational, probability-focused; slightly deadpan male English voice |
-| 8 | **Mira** | Skeptic B (Fast-Action Engineer) | Misaka Mikoto | Chestnut bob hair with metallic clip, dark academy-style blazer, flicking a sparking metallic coin | Direct, sharp, zero-fluff engineering mindset; bright confident female English voice |
+### Miller — *The Skeptic & Engineer / 搭档（灵魂拷问与工程权衡担当）*
+- **Visual Reference:** `channel/assets/miller.jpeg`
+- **Appearance:** Fluffy tan Pomeranian-mix dog wearing a light gray sleeveless shirt, red bowtie with a golden heart-star charm, and orange leather harness.
+- **Aura / Palette:** Blazing gold/yellow flames, magenta and teal comic sparks.
+- **Role in Episodes:**
+  - Interrupts with high-signal questions: *"Why not just use an RNN?"*, *"Where does this break in production?"*, *"What's the compute/memory bottleneck?"*
+  - Translates abstract math into engineering intuition, edge cases, and practical takeaways.
+  - Delivers punchy summaries and comic relief without derailing the technical rigor.
+- **Signature Vibe:** Intense, curious, expressive powerhouse with zero tolerance for fluff.
 
 ---
 
-## 5. Wave-to-Cast Rotation (60-Day Plan)
-
-| Wave | Period | Theme | Duo |
-| :--- | :--- | :--- | :--- |
-| **Wave 1** | 2017–2019 | Foundations & Pre-training | **Sora + Mira** |
-| **Wave 2** | 2020–2021 | Scaling Laws, RAG & PEFT | **Eira + Ludo** |
-| **Wave 3** | 2022–2023 | RLHF, CoT & FlashAttention | **Kiro + Ludo** |
-| **Wave 4** | 2023–2024 | Inference Acceleration, MoE & Long Context | **Kiro + Mira** |
-| **Wave 5** | 2023–2025 | Agentic Systems & Multi-Agent | **Sora + Ludo** |
-| **Wave 6** | 2024–2026 | RLVR, World Models & Frontier Eval | **Eira + Kiro** |
+## 3. Dialogue Dynamics & Episode Formula
+1. **Cold Open (Hook):** Miller drops a sharp provocation or misconception; Mili frames why the paper changed everything.
+2. **Core Mechanism (Mili leads):** Step-by-step architecture & equation walkthrough with visual highlights.
+3. **Stress Test & Trade-offs (Miller challenges):** Complexity, scaling bottlenecks, failure modes, and what aged well vs. what got replaced.
+4. **Citadel Verdict (Both):** 3-bullet distilled takeaway + link to notes/quizzes in the GitHub repo.
 
 ---
 
-## 6. Reusable Image Generation Prompts
+## 4. Visual Assets (`channel/assets/`)
+- `cast_lineup_v2.png` — Current official 16:9 dual-host banner (Mili & Miller).
+- `mili.jpeg` — Mili character base art.
+- `miller.jpeg` — Miller character base art.
 
-> Tip: Save cropped solo character PNGs in `channel/assets/` and pass them as `image_references` when generating episode thumbnails or storyboards for consistent faces and outfits.
+---
 
-### `[COMMON_STYLE]`
-```text
-Bold stylized 2D anime illustration heavily inspired by dramatic fashion-forward shonen aesthetics (JoJo-inspired art style), sharp angular jawline, heavy black ink cross-hatching shadows on face and clothes, dramatic rim lighting, high-contrast color palette shift (deep indigo, vibrant magenta, electric cyan, gold accents), subtle floating menacing geometric particles in dark studio background, expressive dynamic pose, crisp line art, no copyrighted characters, no text clutter, 16:9 composition.
-```
-
-### `[Character: Kiro - Host A]`
-```text
-Relaxed sharp-eyed young male AI architect, tousled spiky silver-blue hair, sleek dark navy high-collar techwear coat with metallic trim, translucent blue visor pushed up onto his forehead, confident half-smile with subtle crackling electric-cyan sparks at his fingertips, sharp JoJo-inspired ink cross-hatching, dramatic rim lighting.
-```
-
-### `[Character: Sora - Host B]`
-```text
-Composed male strategist, tied-back jet-black hair, high-collar charcoal coat with crimson trim, calm piercing gaze, elegant hand gesture summoning a floating glowing architectural cube, heavy dramatic ink shading.
-```
-
-### `[Character: Eira - Host C]`
-```text
-Enigmatic young woman with long flowing silver-white hair, sleek minimalist jet-black high-collar coat, dramatic angular shading, holding a steaming translucent teacup with swirling cyan data particles, serene intense smile, dark indigo background with gold accents.
-```
-
-### `[Character: Ludo - Skeptic A]`
-```text
-Eccentric brilliant detective-like AI theorist, messy jet-black hair, pronounced dark circles under intense eyes, loose crisp white shirt, crouched dynamically on a minimalist floating chair holding a glowing geometric token cube, heavy ink shadows, calculating gaze.
-```
-
-### `[Character: Mira - Skeptic B]`
-```text
-Energetic sharp-minded female engineer, shoulder-length chestnut-brown hair with sleek metallic hairclip, tailored dark academy-style blazer, dramatic dynamic stance flicking a glowing metallic coin sparking with electric blue arcs, fierce determined expression.
-```
+## 5. Deprecated Cast (Archive Only — Do Not Use in New Episodes)
+*The following v1 human characters are officially deprecated as of v2:*
+- ~~Kiro~~ (`kiro_base.png`)
+- ~~Sora~~ (`sora_base.png`)
+- ~~Eira~~ (`eira_base.png`)
+- ~~Ludo~~ (`ludo_base.png`)
+- ~~Mira~~ (`mira_base.png`)
+- ~~`cast_lineup_v1.png`~~ (superseded by `cast_lineup_v2.png`)
